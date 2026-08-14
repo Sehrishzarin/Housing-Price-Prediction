@@ -54,4 +54,4 @@ Housing Price Prediction Dataset (Kaggle) — 2,000 rows, 10 columns:
 Area, Bedrooms, Bathrooms, Floors, YearBuilt, Location, Condition, Garage, Price.
 
 ## Author
-[Your name here]
+Sehrish Zarin
