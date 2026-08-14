@@ -5,7 +5,7 @@ hyperparameter tuning, SHAP explainability, and a live interactive prediction
 tool, deployed with Streamlit.
 
 ## 🔗 Live Demo
-[Add your Streamlit deployment link here after deploying]
+[[Add your Streamlit deployment link here after deploying]](https://housing-price-prediction-akzstswq8eyasvgiifsbkc.streamlit.app/)
 
 ## Project Overview
 This project predicts house prices from features such as area, bedrooms,
